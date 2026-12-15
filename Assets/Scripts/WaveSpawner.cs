@@ -27,12 +27,16 @@ public class WaveSpawner : MonoBehaviour
 
     private IEnumerator RunWaves()
     {
-        yield return new WaitForSeconds(1.5f);
+        yield return null; // Espera 1 frame para o GameFlowManager travar o spawner no Start
+        while (!enabled) yield return null; // Aguarda o fim do menu e da cutscene
+        yield return new WaitForSeconds(1.0f);
 
         while (currentWave < totalWaves)
+
         {
             currentWave++;
             int enemiesToSpawn = startingEnemies + (currentWave - 1);
+            float currentSpawnDelay = Mathf.Max(0.7f, timeBetweenSpawns - (currentWave - 1) * 0.3f);
 
             for (int i = 0; i < enemiesToSpawn; i++)
             {
@@ -41,7 +45,7 @@ public class WaveSpawner : MonoBehaviour
                 GameObject enemy = Instantiate(enemyPrefab, spawnPos, Quaternion.identity);
                 activeEnemies.Add(enemy);
 
-                yield return new WaitForSeconds(timeBetweenSpawns);
+                yield return new WaitForSeconds(currentSpawnDelay);
             }
 
             // Aguarda o jogador derrotar todos os fantasmas da onda atual

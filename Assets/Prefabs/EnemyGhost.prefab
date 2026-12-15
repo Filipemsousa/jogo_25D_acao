@@ -10,7 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4435227967016213436}
   - component: {fileID: 2687844022514816219}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Visual
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -79,7 +79,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 5
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 878e676ebb3706a4487cad390b433d0b, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -105,7 +105,7 @@ GameObject:
   - component: {fileID: 6107226484178877577}
   - component: {fileID: 8730312463154687318}
   - component: {fileID: 5029689921049723601}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: EnemyGhost
   m_TagString: Enemy
   m_Icon: {fileID: 0}
