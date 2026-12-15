@@ -39,6 +39,9 @@ TagManager:
   - 
   - 
   m_SortingLayers:
+  - name: SkyBackground
+    uniqueID: 915755645
+    locked: 0
   - name: Default
     uniqueID: 0
     locked: 0

@@ -27,9 +27,12 @@ public class WaveSpawner : MonoBehaviour
 
     private IEnumerator RunWaves()
     {
-        yield return new WaitForSeconds(1.5f);
+        yield return null; // Espera 1 frame para o GameFlowManager travar o spawner no Start
+        while (!enabled) yield return null; // Aguarda o fim do menu e da cutscene
+        yield return new WaitForSeconds(1.0f);
 
         while (currentWave < totalWaves)
+
         {
             currentWave++;
             int enemiesToSpawn = startingEnemies + (currentWave - 1);
